@@ -1,21 +1,21 @@
-# UWFMGR ¹ÜÀí¹¤¾ß
+# UWFMGR ç®¡ç†å·¥å…·
 
-ÕâÊÇÒ»¸ö»ùÓÚ Delphi ¿ª·¢µÄ Windows `uwfmgr.exe` Í¼ÐÎ»¯¹ÜÀí¹¤¾ß£¬Ê¹ÓÃÁË DevExpress VCL ¿Ø¼þ¿â¡£
+è¿™æ˜¯ä¸€ä¸ªåŸºäºŽ Delphi å¼€å‘çš„ Windows `uwfmgr.exe` å›¾å½¢åŒ–ç®¡ç†å·¥å…·ã€‚
 
-## ÔËÐÐÇ°Ìá
-- **²Ù×÷ÏµÍ³**: Windows 10/11 ÆóÒµ°æ/IoT ÆóÒµ°æ£¬ÇÒÒÑÆôÓÃ Unified Write Filter (UWF) ¹¦ÄÜ¡£
-- **È¨ÏÞ**: ±ØÐëÒÔ **¹ÜÀíÔ±Éí·Ý** ÔËÐÐ¡£
-- **¿ª·¢»·¾³**: Delphi 10.4+, DevExpress VCL v21.2+¡£
+## è¿è¡Œå‰æ
+- **æ“ä½œç³»ç»Ÿ**: Windows 10/11 ä¼ä¸šç‰ˆ/IoT ä¼ä¸šç‰ˆï¼Œä¸”å·²å¯ç”¨ Unified Write Filter (UWF) åŠŸèƒ½ã€‚
+- **æƒé™**: å¿…é¡»ä»¥ **ç®¡ç†å‘˜èº«ä»½** è¿è¡Œã€‚
+- **å¼€å‘çŽ¯å¢ƒ**: Delphi 10.4+ã€‚
 
-## °²×°ËµÃ÷
-1. ±àÒë `UWFMgrGUI.dpr` ÏîÄ¿¡£
-2. È·±£ `uwfmgr.exe` ÔÚÏµÍ³ PATH Â·¾¶ÖÐ£¨Í¨³£Î»ÓÚ `C:\Windows\System32\uwfmgr.exe`£©¡£
-3. ÒÔ¹ÜÀíÔ±Éí·ÝÔËÐÐ `UWFMgrGUI.exe`¡£
+## å®‰è£…è¯´æ˜Ž
+1. ç¼–è¯‘ `UWFMgrGUI.dpr` é¡¹ç›®ã€‚
+2. ç¡®ä¿ `uwfmgr.exe` åœ¨ç³»ç»Ÿ PATH è·¯å¾„ä¸­ï¼ˆé€šå¸¸ä½äºŽ `C:\Windows\System32\uwfmgr.exe`ï¼‰ã€‚
+3. ä»¥ç®¡ç†å‘˜èº«ä»½è¿è¡Œ `UWFMgrGUI.exe`ã€‚
 
-## ÏîÄ¿½á¹¹
-- `Source\Core`: ºËÐÄÂß¼­µ¥Ôª (`uUWFMgr`, `uLogger`)¡£
-- `Source\UI`: VCL ´°ÌåºÍ Frame¡£
-- `Source\Tests`: µ¥Ôª²âÊÔ¡£
+## é¡¹ç›®ç»“æž„
+- `Source\Core`: æ ¸å¿ƒé€»è¾‘å•å…ƒ (`uUWFMgr`, `uLogger`)ã€‚
+- `Source\UI`: VCL çª—ä½“å’Œ Frameã€‚
+- `Source\Tests`: å•å…ƒæµ‹è¯•ã€‚
 
-## ±àÒë·½·¨
-Ê¹ÓÃ Delphi IDE ´ò¿ª `UWFMgrGUI.dpr`¡£È·±£ÒÑÅäÖÃ DevExpress µÄ¿âÂ·¾¶¡£µã»÷¹¹½¨²¢ÔËÐÐ¡£
+## ç¼–è¯‘æ–¹æ³•
+ä½¿ç”¨ Delphi IDE æ‰“å¼€ `UWFMgrGUI.dpr`ã€‚ç‚¹å‡»æž„å»ºå¹¶è¿è¡Œã€‚
